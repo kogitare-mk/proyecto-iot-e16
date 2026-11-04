@@ -117,8 +117,10 @@ El pipeline de datos opera en tres etapas. El ESP32 publica el payload JSON en e
 ### Justificación de la Alerta (Grafana)
 
 * **Umbral Crítico (30 cm):** Definido en el charter del proyecto como límite de seguridad. Es el mismo parámetro utilizado por la máquina de estados (FSM) local para detonar el estado de intrusión.
-* **Margen frente al Ruido ($40\sigma$):** En la GT1 medimos un ruido de $\sigma \approx 0,5$ cm en reposo[cite: 3]. Con objetos a 50 cm, tenemos 20 cm de holgura (un margen de $40\sigma$). Esto hace matemáticamente imposible que el ruido dispare una falsa alarma.
-* **Período de Confirmación («For» de 2 min):** Sirve como filtro de transitorios[cite: 3]. El radar ignora objetos fugaces (como alguien caminando) y solo dispara la alerta (estado Firing) si el obstáculo permanece fijo bloqueando la zona durante 120 segundos completos.
+<<<<<<< HEAD
+* **Margen frente al Ruido ($40\sigma$):** En la GT1 medimos un ruido de $\sigma \approx 0,5$ cm en reposo. Con objetos a 50 cm, tenemos 20 cm de holgura (un margen de $40\sigma$). Esto hace matemáticamente imposible que el ruido dispare una falsa alarma.
+* **Período de Confirmación («For» de 2 min):** Sirve como filtro de transitorios. El radar ignora objetos fugaces (como alguien caminando) y solo dispara la alerta (estado Firing) si el obstáculo permanece fijo bloqueando la zona durante 120 segundos completos.
+>>>>>>> 2b979baae46f1de3073b6ce9acab8804dfd9b087
 * **Detección de Caída (NoData):** Si el ESP32 pierde el WiFi, el envío de datos se detiene. Al acumular 5 minutos sin telemetría, la alerta pasa a estado NoData, notificando visualmente la caída del nodo.
 
 
