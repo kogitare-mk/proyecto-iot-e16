@@ -39,7 +39,7 @@ Reference validated by: <Reiner>
 | Calculated sound velocity by room temperature      | <341.6m/s> (341,6 at 17 °C) |
 | Delay between shots                | <100ms> |
 | Sweep arc                          | from 10 to 170 degrees, 10 degree jumps |
-| Sensor assembly                    | <Centered and stable on top of the servomotor> |
+| Sensor assembly                    | Centered and stable on top of the servomotor|
 | Servomotor supply                  | 5V Rail, Common ground|
 
 | Criteria                                        | Accepted tolerance |
