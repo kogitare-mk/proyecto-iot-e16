@@ -1,3 +1,7 @@
+### Idiomas / Languages
+[English](./README.en.md)
+[Español](./README.es.md)
+
 ### Seguimiento y funcionamiento del proyecto P14 - Radar Ultrasónico de barrido
 Integrantes del proyecto: Martin Ferreira, Lukas Fuentes, Lucas Miranda, Martin Caniuñir, Ángel Sepulveda
 __________________________________________________________________________________________________________________
@@ -108,8 +112,6 @@ El pipeline de datos opera en tres etapas. El ESP32 publica el payload JSON en e
 * **Período de Confirmación («For» de 2 min):** Sirve como filtro de transitorios. El radar ignora objetos fugaces (como alguien caminando) y solo dispara la alerta (estado Firing) si el obstáculo permanece fijo bloqueando la zona durante 120 segundos completos.
 >>>>>>> 2b979baae46f1de3073b6ce9acab8804dfd9b087
 * **Detección de Caída (NoData):** Si el ESP32 pierde el WiFi, el envío de datos se detiene. Al acumular 5 minutos sin telemetría, la alerta pasa a estado NoData, notificando visualmente la caída del nodo.
-
-
 
 ### Comando Remoto y Seguridad (Node-RED)
 
