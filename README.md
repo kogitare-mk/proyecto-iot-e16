@@ -58,20 +58,6 @@ Referencia validada por: <Reiner>
 | Sin obstaculo (apuntando al vacio) | < >MAX / 0>  | <Si se detectan 4 errores en una vuelta completa, transiciona a ESTADO_ERROR y mueve el servo a 90 grados (salida segura).>                     |
 | Objeto dentro de la zona muerta    | <lecturas erráticas>                | <Se filtrará mediante la tolerancia o se ignorará si excede los límites lógicos.>                         |
 
-### Tiempo de asentamiento del servo (paso 3 + script) //Se continuara el readme 
-Salto empleado: de <10> a <170>   Banda de estabilidad: <90cm> (del paso 2)
-
-| Repeticion | Valor final (cm) | Asentado a los (ms) |
-|------------|------------------|---------------------|
-| 1          | <>               | <>                  |
-| 2          | <>               | <>                  |
-| 3          | <>               | <>                  |
-| 4          | <>               | <>                  |
-| 5          | <>               | <>                  |
-
-Asentamiento medio: <ms>    PEOR caso: <ms>
-Parametro adoptado: ASENTAMIENTO_MS = <1700ms>
-
 Se adopta el PEOR caso redondeado hacia arriba, no el promedio: un angulo mal
 medido de cada cinco basta para deformar el mapa completo, y en un mapa el error
 de un solo punto se ve.
