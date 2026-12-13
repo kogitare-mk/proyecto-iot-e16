@@ -1,6 +1,6 @@
 ### Idiomas / Languages
-[English](./README.en.md)
-[Español](./README.es.md)
+* [English](readme_folder/README.en.md)
+* [Español](readme_folder/README.es.md)
 
 ### Seguimiento y funcionamiento del proyecto P14 - Radar Ultrasónico de barrido
 Integrantes del proyecto: Martin Ferreira, Lukas Fuentes, Lucas Miranda, Martin Caniuñir, Ángel Sepulveda
