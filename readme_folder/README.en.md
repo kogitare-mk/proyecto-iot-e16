@@ -56,7 +56,7 @@ Reference validated by: <Reiner>
 | Provocated situation          | Sensor response | Action caused by Firmware |
 |--------------------------------|----------------------|----------------------------|
 | No obstacle (Lost signal) | < >MAX / 0>  | <If 4 errors are detected in a full sweep, changes to ESTADO_ERROR (Default error case) and moves the servomotor to 90 degrees>                     |
-| Object in sensor dead zone    | <Wrong lectures>        | <Filtered by default, or it'll be ignored if the logical limits are exceeded>                         |
+| Object in sensor dead zone    | Wrong lectures       | <Filtered by default, or it'll be ignored if the logical limits are exceeded>                         |
 
 The worst case scenario, rounded up, is used instead of the average; One incorrect measuremed angle out of five can cause the polar map to distort, and on a map, an error at a single point is visible
 
